@@ -39,7 +39,6 @@ HMAC-SHA256 with a timing-safe comparison. The unique eventId and the pending-on
 ## Notifications
 Email is simulated. Rows start unsent, are claimed atomically, and can be retried without creating assignments. A claim stuck for 60 s can be retried.
 
-## Assumptions and limits
-- A successful payment resets the used count to 0, so a provider can receive more than 10 leads in that calendar month.
+
 
 
