@@ -41,5 +41,5 @@ Email is simulated. Rows start unsent, are claimed atomically, and can be retrie
 
 ## Assumptions and limits
 - A successful payment resets the used count to 0, so a provider can receive more than 10 leads in that calendar month.
-- The dashboard is public as the brief asks for a testing view; real use needs provider login.
+- The dashboard is public as the brief asks for a testing view; real use.
 
